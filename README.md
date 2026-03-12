@@ -1,4 +1,4 @@
 # marscellia
 This is my first Git Repository.
 <br>
-Author - Shiwang Thakur
+Author - Shiwang Thakur (marscellia)
